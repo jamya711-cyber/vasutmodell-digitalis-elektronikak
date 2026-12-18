@@ -1,7 +1,7 @@
-Saját fejlesztésű modellvasúti elektronikák, PIC mikrokontrolleres programok (`.asm`), közvetlenül beégethető `.hex` fájlok 
-és kapcsolási dokumentációk gyűjteménye.
+Saját fejlesztésü modellvasúti elektronikák, PIC mikrokontrolleres programok (`.asm`), közvetlenül beégethetö `.hex` fájlok 
+és kapcsolási dokumentációk gyüjteménye.
 Használat:
-Kezdőknek / gyors égetéshez: A mappákban található kész `.hex` fájl közvetlenül beégethető a megfelelő PIC mikrokontrollerbe.
-Fejlesztőknek: A forráskód (`.asm`) MPLAB(pl. v8.92) környezetben szabadon módosítható és újrafordítható.
+Kezdöknek / gyors égetéshez: A mappákban található kész `.hex` fájl közvetlenül beégethetö a megfelelö PIC mikrokontrollerbe.
+Fejlesztöknek: A forráskód (`.asm`) MPLAB(pl. v8.92) környezetben szabadon módosítható és újrafordítható.
 
-Hobbi célra szabadon felhasználható és megépíthető.
+Hobbi célra szabadon felhasználható és megépíthetö.
