@@ -1,1 +1,29 @@
-# RIVAROSSI HR-2784 diesel vontató dekódereSzükség volt egy ilyen mozgatóra a fordító-koronghoz. Nomeg a kihívás a kicsiny hely miatt!## Fõbb mûszaki adatok* **Tápfeszültség:** pl. 14-16V DCC sínjel* **Mikrokontroller:** PIC12F1840* **Kimenetek száma:** 2 motor + 2 világitás* **Bemenetek száma:** 1 BEMF + 1 DCC-parancs* **Szoftver verzió:** v2.0  (a v1.0 2db FDC6333C-vel készült, de meghibásodott, akkoriban új nem volt kapható)## Mûködési leírásPWM-es motor-meghajtást biztosit. A sebesség/terhelés szabályozása PDFF-alapon történik a BEMF felhasználásával.A bal és jobb lámpák fényerõi külön vezéreltek, így valódi DITCH-effektre képes.## Fájlok a mappában* `RIVAROSSI__kapcsolás.pdf` – A teljes kapcsolási rajz és alkatrészlista* `RIVAROSSI__.sch`* `RIVAROSSI__.brd`* `__1840-16M_44usec-IRQs_EMFctrl_SVC_SHTwoM_MozVez__SOGLIAdizel.asm` – A mikrokontroller kommentezett forráskódja* `RIVAROSSI.hex`* `RIVAROSSI__CV-jei.docx`## Fotók és videó* Az elkészült panel képei a `kepek/` mappában találhatók.* **Mûködés közbeni videó:** [Kattints ide a YouTube-videó megtekintéséhez](IDE_JON_MAJD_A_YOUTUBE_LINK)## Licenc / FelhasználásSzabadon utánépíthetõ és módosítható oktatási és hobbi célokra, a forrás megjelölésével.
+# RIVAROSSI HR-2784 diesel vontatÃ³ dekÃ³dere
+
+SzÃ¼ksÃ©g volt egy ilyen mozgatÃ³ra a fordÃ­tÃ³-koronghoz. Nomeg a kihÃ­vÃ¡s a kicsiny hely miatt!
+
+## FÅ‘bb mÅ±szaki adatok
+* **TÃ¡pfeszÃ¼ltsÃ©g:** pl. 14-16V DCC sÃ­njel
+* **Mikrokontroller:** PIC12F1840
+* **Kimenetek szÃ¡ma:** 2 motor + 2 vilÃ¡gitÃ¡s
+* **Bemenetek szÃ¡ma:** 1 BEMF + 1 DCC-parancs
+* **Szoftver verziÃ³:** v2.0  (a v1.0 2db FDC6333C-vel kÃ©szÃ¼lt, de meghibÃ¡sodott, akkoriban Ãºj nem volt kaphatÃ³)
+
+## MÅ±kÃ¶dÃ©si leÃ­rÃ¡s
+PWM-es motor-meghajtÃ¡st biztosit. A sebessÃ©g/terhelÃ©s szabÃ¡lyozÃ¡sa PDFF-alapon tÃ¶rtÃ©nik a BEMF felhasznÃ¡lÃ¡sÃ¡val.
+A bal Ã©s jobb lÃ¡mpÃ¡k fÃ©nyerÅ‘i kÃ¼lÃ¶n vezÃ©reltek, Ã­gy valÃ³di DITCH-effektre kÃ©pes.
+
+## FÃ¡jlok a mappÃ¡ban
+* `RIVAROSSI__kapcsolÃ¡s.pdf` â€“ A teljes kapcsolÃ¡si rajz Ã©s alkatrÃ©szlista
+* `RIVAROSSI__.sch`
+* `RIVAROSSI__.brd`
+* `__1840-16M_44usec-IRQs_EMFctrl_SVC_SHTwoM_MozVez__SOGLIAdizel.asm` â€“ A mikrokontroller kommentezett forrÃ¡skÃ³dja
+* `RIVAROSSI.hex`
+* `RIVAROSSI__CV-jei.docx`
+
+## FotÃ³k Ã©s videÃ³
+* Az elkÃ©szÃ¼lt panel kÃ©pei a `kepek/` mappÃ¡ban talÃ¡lhatÃ³k.
+* **MÅ±kÃ¶dÃ©s kÃ¶zbeni videÃ³:** https://youtu.be/8fRmPnenxhY
+
+## Licenc / FelhasznÃ¡lÃ¡s
+Szabadon utÃ¡nÃ©pÃ­thetÅ‘ Ã©s mÃ³dosÃ­thatÃ³ oktatÃ¡si Ã©s hobbi cÃ©lokra, a forrÃ¡s megjelÃ¶lÃ©sÃ©vel.
