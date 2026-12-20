@@ -18,7 +18,7 @@ A bal és jobb lámpák fényerői külön vezéreltek, így valódi DITCH-effek
 * `RIVAROSSI__.sch`
 * `RIVAROSSI__.brd`
 * `__1840-16M_44usec-IRQs_EMFctrl_SVC_SHTwoM_MozVez__SOGLIAdizel.asm` – A mikrokontroller kommentezett forráskódja
-* `RIVAROSSI.hex`
+* `__1840-16M_44usec-IRQs_EMFctrl_SVC_SHTwoM_MozVez__SOGLIAdizel.hex`
 * `RIVAROSSI__CV-jei.docx`
 
 ## Fotók és videó
